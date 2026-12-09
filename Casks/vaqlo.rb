@@ -1,9 +1,10 @@
 cask "vaqlo" do
-  version "0.1.11"
-  sha256 "c60b1a5f4b868dba320bd376f339d8cd5dc52e932d9c8d5b373ba76913c4c2ea"
+  version "0.1.12"
+  sha256 "ec9d98958834b1d53f345b360d49977c8e1fb21ce4ad8b1fc1804a0b1e03bd00"
 
   url "https://github.com/ivshestakov/vaqlo.app/releases/download/v#{version}/Vaqlo-#{version}.dmg",
       verified: "github.com/ivshestakov/vaqlo.app/"
+  name "sra4"
   name "Vaqlo"
   desc "Local meeting recorder with on-device Whisper transcription"
   homepage "https://panic-kit.com/vaqlo/"
@@ -16,7 +17,7 @@ cask "vaqlo" do
   auto_updates true
   depends_on macos: :sequoia
 
-  app "Vaqlo.app"
+  app "sra4.app"
 
   zap trash: [
     "~/Library/Application Support/Vaqlo",
