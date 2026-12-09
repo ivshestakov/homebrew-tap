@@ -1,6 +1,6 @@
 cask "vaqlo" do
-  version "0.1.12"
-  sha256 "ec9d98958834b1d53f345b360d49977c8e1fb21ce4ad8b1fc1804a0b1e03bd00"
+  version "0.1.13"
+  sha256 "699a9b42b60758ba8e419d9d051748c2a97dd6e95aa70392a95ce89c9fb6bbe5"
 
   url "https://github.com/ivshestakov/vaqlo.app/releases/download/v#{version}/Vaqlo-#{version}.dmg",
       verified: "github.com/ivshestakov/vaqlo.app/"
