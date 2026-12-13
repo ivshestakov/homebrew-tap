@@ -7,7 +7,7 @@ cask "vaqlo" do
   name "sra4"
   name "Vaqlo"
   desc "Local meeting recorder with on-device Whisper transcription"
-  homepage "https://panic-kit.com/vaqlo/"
+  homepage "https://panic-kit.com/sra4/"
 
   livecheck do
     url "https://panic-kit.com/vaqlo/appcast.xml"
