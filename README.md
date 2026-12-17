@@ -15,6 +15,6 @@ brew install --cask memka
 | [`vaqlo`](Casks/vaqlo.rb) | [Vaqlo](https://panic-kit.com/vaqlo/) — local meeting recorder with on-device transcription |
 | [`memka`](Casks/memka.rb) | [Memka](https://panic-kit.com/memka/) — menu-bar notes on who needs to hear what, sorted by person |
 
-All apps are signed with an Apple Developer ID and notarized. Skald and Vaqlo
-update themselves via Sparkle (`auto_updates true`), so their cask version only
-matters at install time. Memka updates with `brew upgrade --cask memka`.
+All apps are signed with an Apple Developer ID and notarized. They
+update themselves via Sparkle (`auto_updates true`), so the cask version only
+matters at install time.

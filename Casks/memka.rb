@@ -1,6 +1,6 @@
 cask "memka" do
-  version "0.4.0"
-  sha256 "8edf0a711daf3d3c9b9a966839412dd898f20394c49c0befc2036053d13b7d1e"
+  version "0.5.0"
+  sha256 "a362d4c4c10d49a69f02f3fcd4215c92b1120a7cb92366edee2b438c8f5c73e9"
 
   url "https://github.com/ivshestakov/memka.app/releases/download/v#{version}/Memka-#{version}.dmg"
   name "Memka"
@@ -8,10 +8,11 @@ cask "memka" do
   homepage "https://panic-kit.com/memka/"
 
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://panic-kit.com/memka/appcast.xml"
+    strategy :sparkle, &:short_version
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
