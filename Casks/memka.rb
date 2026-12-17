@@ -2,8 +2,7 @@ cask "memka" do
   version "0.4.0"
   sha256 "8edf0a711daf3d3c9b9a966839412dd898f20394c49c0befc2036053d13b7d1e"
 
-  url "https://github.com/ivshestakov/memka.app/releases/download/v#{version}/Memka-#{version}.dmg",
-      verified: "github.com/ivshestakov/memka.app/"
+  url "https://github.com/ivshestakov/memka.app/releases/download/v#{version}/Memka-#{version}.dmg"
   name "Memka"
   desc "Menu-bar notes on who needs to hear what, sorted by person"
   homepage "https://panic-kit.com/memka/"
