@@ -1,6 +1,6 @@
 cask "memka" do
-  version "0.6.1"
-  sha256 "c1f234ddb5909d8147de3c833b9e487875dd30493d1b607d86d923aceb5ca669"
+  version "0.7.0"
+  sha256 "16eceefb25f85ad8b7132afcfba5111444b898acc1102119ce95c49846c6629c"
 
   url "https://github.com/ivshestakov/memka.app/releases/download/v#{version}/Memka-#{version}.dmg"
   name "Memka"
